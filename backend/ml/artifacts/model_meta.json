@@ -1,0 +1,46 @@
+{
+  "model_type": "RandomForestClassifier (Scikit-learn)",
+  "xai_engine": "SHAP TreeExplainer",
+  "training_rows": 2400,
+  "test_rows": 528,
+  "accuracy": 0.714,
+  "roc_auc": 0.7623,
+  "default_rate": 0.255,
+  "base_probability": 0.2548,
+  "feature_columns": [
+    "loan_to_income_ratio",
+    "debt_to_income_ratio",
+    "land_acres",
+    "annual_income_lakhs",
+    "existing_debt_lakhs",
+    "loan_amount_lakhs",
+    "irrigation_risk_code",
+    "crop_volatility_index",
+    "region_rainfall_risk",
+    "historical_repayment_score"
+  ],
+  "feature_labels": {
+    "loan_to_income_ratio": "Loan-to-Income Ratio",
+    "debt_to_income_ratio": "Existing Debt-to-Income Ratio",
+    "land_acres": "Cultivated Land Size (acres)",
+    "annual_income_lakhs": "Annual Farm Income (\u20b9 Lakhs)",
+    "existing_debt_lakhs": "Existing Debt (\u20b9 Lakhs)",
+    "loan_amount_lakhs": "Requested Loan Amount (\u20b9 Lakhs)",
+    "irrigation_risk_code": "Irrigation Dependency",
+    "crop_volatility_index": "Crop Revenue Volatility",
+    "region_rainfall_risk": "Regional Rainfall Volatility",
+    "historical_repayment_score": "Credit / Repayment Score"
+  },
+  "feature_importances": {
+    "historical_repayment_score": 0.3004,
+    "loan_to_income_ratio": 0.1248,
+    "debt_to_income_ratio": 0.1211,
+    "irrigation_risk_code": 0.1088,
+    "land_acres": 0.0728,
+    "annual_income_lakhs": 0.0726,
+    "loan_amount_lakhs": 0.0642,
+    "existing_debt_lakhs": 0.0622,
+    "region_rainfall_risk": 0.0477,
+    "crop_volatility_index": 0.0253
+  }
+}

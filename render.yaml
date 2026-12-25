@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: agritrust-api
+    env: docker
+    rootDir: backend
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: AGRITRUST_SECRET
+        generateValue: true

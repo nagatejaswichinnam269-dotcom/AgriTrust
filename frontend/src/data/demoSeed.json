@@ -1,0 +1,1937 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ravi Deshmukh",
+      "email": "farmer@agritrust.demo",
+      "role": "farmer",
+      "region": "Maharashtra",
+      "phone": "+91 98230 11204"
+    },
+    {
+      "id": 2,
+      "name": "Ananya Reddy",
+      "email": "ananya@agritrust.demo",
+      "role": "farmer",
+      "region": "Andhra Pradesh",
+      "phone": "+91 98490 33182"
+    },
+    {
+      "id": 3,
+      "name": "Gurpreet Singh",
+      "email": "gurpreet@agritrust.demo",
+      "role": "farmer",
+      "region": "Punjab",
+      "phone": "+91 98140 55210"
+    },
+    {
+      "id": 4,
+      "name": "Lakshmi Devi",
+      "email": "lakshmi@agritrust.demo",
+      "role": "farmer",
+      "region": "Karnataka",
+      "phone": "+91 98450 77814"
+    },
+    {
+      "id": 5,
+      "name": "Priya Kulkarni",
+      "email": "bank@agritrust.demo",
+      "role": "bank",
+      "region": "Maharashtra",
+      "phone": "+91 98201 44001"
+    },
+    {
+      "id": 6,
+      "name": "Vikram Nair",
+      "email": "insurance@agritrust.demo",
+      "role": "insurance",
+      "region": "Karnataka",
+      "phone": "+91 98800 66201"
+    }
+  ],
+  "loans": [
+    {
+      "id": 7,
+      "loan_code": "LN-2026-107",
+      "farmer_id": 3,
+      "crop_type": "Sugarcane",
+      "region": "Punjab",
+      "season": "Kharif 2026",
+      "land_acres": 6.4,
+      "annual_income": 510000.0,
+      "existing_debt": 110000.0,
+      "irrigation_type": "Canal",
+      "repayment_score": 740,
+      "loan_amount": 210000.0,
+      "disbursed_amount": 0.0,
+      "outstanding_balance": 0.0,
+      "status": "Pending",
+      "decision_reason": "",
+      "decided_by": "",
+      "insured": false,
+      "wants_insurance": false,
+      "coverage_plan": "none",
+      "risk_score": 5.2,
+      "risk_tier": "Low",
+      "needs_bank_review": false,
+      "review_status": "None",
+      "review_note": "",
+      "created_at": "2026-12-24T06:58:20.771870+00:00",
+      "updated_at": "2026-12-24T06:58:20.771870+00:00",
+      "farmer_name": "Gurpreet Singh",
+      "farmer_email": "gurpreet@agritrust.demo",
+      "farmer_phone": "+91 98140 55210",
+      "xai": {
+        "risk_score": 5.2,
+        "risk_probability": 0.0521,
+        "risk_tier": "Low",
+        "base_risk_score": 49.9,
+        "recommendation": "Strong repayment capacity. Suitable for standard approval.",
+        "model_type": "RandomForestClassifier (Scikit-learn)",
+        "xai_engine": "SHAP TreeExplainer",
+        "contributions": [
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 740.0,
+            "display_value": "740 / 900",
+            "shap_value": -13.57,
+            "direction": "reduces_risk",
+            "reason": "Repayment history score of 740 lowers risk by 13.6 pts."
+          },
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 0.412,
+            "display_value": "0.41x",
+            "shap_value": -8.08,
+            "direction": "reduces_risk",
+            "reason": "Requested loan is 0.41x annual farm income, which lowers risk by 8.1 pts."
+          },
+          {
+            "feature": "irrigation_risk_code",
+            "label": "Irrigation Dependency",
+            "raw_value": 1.0,
+            "display_value": "Canal",
+            "shap_value": -7.85,
+            "direction": "reduces_risk",
+            "reason": "Canal irrigation profile lowers rainfall exposure risk by 7.9 pts."
+          },
+          {
+            "feature": "debt_to_income_ratio",
+            "label": "Existing Debt-to-Income Ratio",
+            "raw_value": 0.216,
+            "display_value": "22%",
+            "shap_value": -6.39,
+            "direction": "reduces_risk",
+            "reason": "Existing debt equals 22% of annual income, which lowers risk by 6.4 pts."
+          },
+          {
+            "feature": "region_rainfall_risk",
+            "label": "Regional Rainfall Volatility",
+            "raw_value": 0.22,
+            "display_value": "Punjab (0.22)",
+            "shap_value": -2.8,
+            "direction": "reduces_risk",
+            "reason": "Punjab historical rainfall variability lowers risk by 2.8 pts."
+          },
+          {
+            "feature": "loan_amount_lakhs",
+            "label": "Requested Loan Amount (\u20b9 Lakhs)",
+            "raw_value": 2.1,
+            "display_value": "\u20b92.10L",
+            "shap_value": -2.05,
+            "direction": "reduces_risk",
+            "reason": "Requested principal of \u20b92.10L lowers risk by 2.1 pts."
+          },
+          {
+            "feature": "annual_income_lakhs",
+            "label": "Annual Farm Income (\u20b9 Lakhs)",
+            "raw_value": 5.1,
+            "display_value": "\u20b95.10L",
+            "shap_value": -2.01,
+            "direction": "reduces_risk",
+            "reason": "Annual farm income of \u20b95.10L lowers repayment risk by 2.0 pts."
+          },
+          {
+            "feature": "land_acres",
+            "label": "Cultivated Land Size (acres)",
+            "raw_value": 6.4,
+            "display_value": "6.4 acres",
+            "shap_value": -1.83,
+            "direction": "reduces_risk",
+            "reason": "Cultivated area of 6.4 acres lowers operational risk by 1.8 pts."
+          },
+          {
+            "feature": "existing_debt_lakhs",
+            "label": "Existing Debt (\u20b9 Lakhs)",
+            "raw_value": 1.1,
+            "display_value": "\u20b91.10L",
+            "shap_value": -0.73,
+            "direction": "reduces_risk",
+            "reason": "Outstanding prior debt of \u20b91.10L lowers risk by 0.7 pts."
+          },
+          {
+            "feature": "crop_volatility_index",
+            "label": "Crop Revenue Volatility",
+            "raw_value": 0.5,
+            "display_value": "Sugarcane (0.50)",
+            "shap_value": 0.6,
+            "direction": "increases_risk",
+            "reason": "Sugarcane price/yield volatility raises risk by 0.6 pts."
+          }
+        ],
+        "summary_points": [
+          "Repayment history score of 740 lowers risk by 13.6 pts.",
+          "Requested loan is 0.41x annual farm income, which lowers risk by 8.1 pts.",
+          "Canal irrigation profile lowers rainfall exposure risk by 7.9 pts.",
+          "Existing debt equals 22% of annual income, which lowers risk by 6.4 pts."
+        ],
+        "top_risk_factors": [
+          {
+            "feature": "crop_volatility_index",
+            "label": "Crop Revenue Volatility",
+            "raw_value": 0.5,
+            "display_value": "Sugarcane (0.50)",
+            "shap_value": 0.6,
+            "direction": "increases_risk",
+            "reason": "Sugarcane price/yield volatility raises risk by 0.6 pts."
+          }
+        ],
+        "top_protective_factors": [
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 740.0,
+            "display_value": "740 / 900",
+            "shap_value": -13.57,
+            "direction": "reduces_risk",
+            "reason": "Repayment history score of 740 lowers risk by 13.6 pts."
+          },
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 0.412,
+            "display_value": "0.41x",
+            "shap_value": -8.08,
+            "direction": "reduces_risk",
+            "reason": "Requested loan is 0.41x annual farm income, which lowers risk by 8.1 pts."
+          },
+          {
+            "feature": "irrigation_risk_code",
+            "label": "Irrigation Dependency",
+            "raw_value": 1.0,
+            "display_value": "Canal",
+            "shap_value": -7.85,
+            "direction": "reduces_risk",
+            "reason": "Canal irrigation profile lowers rainfall exposure risk by 7.9 pts."
+          }
+        ]
+      },
+      "policy": null,
+      "repayments": [],
+      "bank_reviews": []
+    },
+    {
+      "id": 6,
+      "loan_code": "LN-2026-106",
+      "farmer_id": 2,
+      "crop_type": "Cotton",
+      "region": "Maharashtra",
+      "season": "Kharif 2026",
+      "land_acres": 1.6,
+      "annual_income": 130000.0,
+      "existing_debt": 145000.0,
+      "irrigation_type": "Rainfed",
+      "repayment_score": 510,
+      "loan_amount": 220000.0,
+      "disbursed_amount": 0.0,
+      "outstanding_balance": 0.0,
+      "status": "Rejected",
+      "decision_reason": "Existing debt exceeds 110% of annual income and requested loan is 1.69x income on rainfed land.",
+      "decided_by": "bank@agritrust.demo",
+      "insured": false,
+      "wants_insurance": false,
+      "coverage_plan": "none",
+      "risk_score": 94.1,
+      "risk_tier": "High",
+      "needs_bank_review": false,
+      "review_status": "None",
+      "review_note": "",
+      "created_at": "2026-12-14T06:58:20.771870+00:00",
+      "updated_at": "2026-12-16T06:58:20.771870+00:00",
+      "farmer_name": "Ananya Reddy",
+      "farmer_email": "ananya@agritrust.demo",
+      "farmer_phone": "+91 98490 33182",
+      "xai": {
+        "risk_score": 94.1,
+        "risk_probability": 0.941,
+        "risk_tier": "High",
+        "base_risk_score": 49.9,
+        "recommendation": "Elevated default probability. Bank officer review, collateral, or insurance advised.",
+        "model_type": "RandomForestClassifier (Scikit-learn)",
+        "xai_engine": "SHAP TreeExplainer",
+        "contributions": [
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 510.0,
+            "display_value": "510 / 900",
+            "shap_value": 14.4,
+            "direction": "increases_risk",
+            "reason": "Repayment history score of 510 raises risk by 14.4 pts."
+          },
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 1.692,
+            "display_value": "1.69x",
+            "shap_value": 6.43,
+            "direction": "increases_risk",
+            "reason": "Requested loan is 1.69x annual farm income, which raises risk by 6.4 pts."
+          },
+          {
+            "feature": "debt_to_income_ratio",
+            "label": "Existing Debt-to-Income Ratio",
+            "raw_value": 1.115,
+            "display_value": "112%",
+            "shap_value": 6.03,
+            "direction": "increases_risk",
+            "reason": "Existing debt equals 112% of annual income, which raises risk by 6.0 pts."
+          },
+          {
+            "feature": "irrigation_risk_code",
+            "label": "Irrigation Dependency",
+            "raw_value": 3.0,
+            "display_value": "Rainfed",
+            "shap_value": 6.0,
+            "direction": "increases_risk",
+            "reason": "Rainfed irrigation profile raises rainfall exposure risk by 6.0 pts."
+          },
+          {
+            "feature": "annual_income_lakhs",
+            "label": "Annual Farm Income (\u20b9 Lakhs)",
+            "raw_value": 1.3,
+            "display_value": "\u20b91.30L",
+            "shap_value": 3.57,
+            "direction": "increases_risk",
+            "reason": "Annual farm income of \u20b91.30L raises repayment risk by 3.6 pts."
+          },
+          {
+            "feature": "land_acres",
+            "label": "Cultivated Land Size (acres)",
+            "raw_value": 1.6,
+            "display_value": "1.6 acres",
+            "shap_value": 2.75,
+            "direction": "increases_risk",
+            "reason": "Cultivated area of 1.6 acres raises operational risk by 2.8 pts."
+          },
+          {
+            "feature": "region_rainfall_risk",
+            "label": "Regional Rainfall Volatility",
+            "raw_value": 0.68,
+            "display_value": "Maharashtra (0.68)",
+            "shap_value": 2.7,
+            "direction": "increases_risk",
+            "reason": "Maharashtra historical rainfall variability raises risk by 2.7 pts."
+          },
+          {
+            "feature": "crop_volatility_index",
+            "label": "Crop Revenue Volatility",
+            "raw_value": 0.62,
+            "display_value": "Cotton (0.62)",
+            "shap_value": 0.91,
+            "direction": "increases_risk",
+            "reason": "Cotton price/yield volatility raises risk by 0.9 pts."
+          },
+          {
+            "feature": "existing_debt_lakhs",
+            "label": "Existing Debt (\u20b9 Lakhs)",
+            "raw_value": 1.45,
+            "display_value": "\u20b91.45L",
+            "shap_value": 0.79,
+            "direction": "increases_risk",
+            "reason": "Outstanding prior debt of \u20b91.45L raises risk by 0.8 pts."
+          },
+          {
+            "feature": "loan_amount_lakhs",
+            "label": "Requested Loan Amount (\u20b9 Lakhs)",
+            "raw_value": 2.2,
+            "display_value": "\u20b92.20L",
+            "shap_value": 0.59,
+            "direction": "increases_risk",
+            "reason": "Requested principal of \u20b92.20L raises risk by 0.6 pts."
+          }
+        ],
+        "summary_points": [
+          "Repayment history score of 510 raises risk by 14.4 pts.",
+          "Requested loan is 1.69x annual farm income, which raises risk by 6.4 pts.",
+          "Existing debt equals 112% of annual income, which raises risk by 6.0 pts.",
+          "Rainfed irrigation profile raises rainfall exposure risk by 6.0 pts."
+        ],
+        "top_risk_factors": [
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 510.0,
+            "display_value": "510 / 900",
+            "shap_value": 14.4,
+            "direction": "increases_risk",
+            "reason": "Repayment history score of 510 raises risk by 14.4 pts."
+          },
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 1.692,
+            "display_value": "1.69x",
+            "shap_value": 6.43,
+            "direction": "increases_risk",
+            "reason": "Requested loan is 1.69x annual farm income, which raises risk by 6.4 pts."
+          },
+          {
+            "feature": "debt_to_income_ratio",
+            "label": "Existing Debt-to-Income Ratio",
+            "raw_value": 1.115,
+            "display_value": "112%",
+            "shap_value": 6.03,
+            "direction": "increases_risk",
+            "reason": "Existing debt equals 112% of annual income, which raises risk by 6.0 pts."
+          }
+        ],
+        "top_protective_factors": []
+      },
+      "policy": null,
+      "repayments": [],
+      "bank_reviews": []
+    },
+    {
+      "id": 5,
+      "loan_code": "LN-2026-105",
+      "farmer_id": 4,
+      "crop_type": "Pulses",
+      "region": "Karnataka",
+      "season": "Kharif 2026",
+      "land_acres": 2.8,
+      "annual_income": 190000.0,
+      "existing_debt": 45000.0,
+      "irrigation_type": "Rainfed",
+      "repayment_score": 655,
+      "loan_amount": 95000.0,
+      "disbursed_amount": 95000.0,
+      "outstanding_balance": 95000.0,
+      "status": "Approved",
+      "decision_reason": "Approved uninsured on farmer opt-out; flagged for seasonal monitoring.",
+      "decided_by": "bank@agritrust.demo",
+      "insured": false,
+      "wants_insurance": false,
+      "coverage_plan": "none",
+      "risk_score": 63.0,
+      "risk_tier": "Medium",
+      "needs_bank_review": true,
+      "review_status": "Pending Review",
+      "review_note": "Uninsured loan in moderate deficit zone. No insurance payout available; bank review required for tenure extension.",
+      "created_at": "2026-12-06T06:58:20.771870+00:00",
+      "updated_at": "2026-12-08T06:58:20.771870+00:00",
+      "farmer_name": "Lakshmi Devi",
+      "farmer_email": "lakshmi@agritrust.demo",
+      "farmer_phone": "+91 98450 77814",
+      "xai": {
+        "risk_score": 63.0,
+        "risk_probability": 0.6302,
+        "risk_tier": "Medium",
+        "base_risk_score": 49.9,
+        "recommendation": "Moderate risk drivers present. Recommend approval with weather insurance.",
+        "model_type": "RandomForestClassifier (Scikit-learn)",
+        "xai_engine": "SHAP TreeExplainer",
+        "contributions": [
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 655.0,
+            "display_value": "655 / 900",
+            "shap_value": 11.82,
+            "direction": "increases_risk",
+            "reason": "Repayment history score of 655 raises risk by 11.8 pts."
+          },
+          {
+            "feature": "irrigation_risk_code",
+            "label": "Irrigation Dependency",
+            "raw_value": 3.0,
+            "display_value": "Rainfed",
+            "shap_value": 10.86,
+            "direction": "increases_risk",
+            "reason": "Rainfed irrigation profile raises rainfall exposure risk by 10.9 pts."
+          },
+          {
+            "feature": "debt_to_income_ratio",
+            "label": "Existing Debt-to-Income Ratio",
+            "raw_value": 0.237,
+            "display_value": "24%",
+            "shap_value": -8.12,
+            "direction": "reduces_risk",
+            "reason": "Existing debt equals 24% of annual income, which lowers risk by 8.1 pts."
+          },
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 0.5,
+            "display_value": "0.50x",
+            "shap_value": -6.68,
+            "direction": "reduces_risk",
+            "reason": "Requested loan is 0.50x annual farm income, which lowers risk by 6.7 pts."
+          },
+          {
+            "feature": "annual_income_lakhs",
+            "label": "Annual Farm Income (\u20b9 Lakhs)",
+            "raw_value": 1.9,
+            "display_value": "\u20b91.90L",
+            "shap_value": 4.71,
+            "direction": "increases_risk",
+            "reason": "Annual farm income of \u20b91.90L raises repayment risk by 4.7 pts."
+          },
+          {
+            "feature": "existing_debt_lakhs",
+            "label": "Existing Debt (\u20b9 Lakhs)",
+            "raw_value": 0.45,
+            "display_value": "\u20b90.45L",
+            "shap_value": -3.45,
+            "direction": "reduces_risk",
+            "reason": "Outstanding prior debt of \u20b90.45L lowers risk by 3.4 pts."
+          },
+          {
+            "feature": "region_rainfall_risk",
+            "label": "Regional Rainfall Volatility",
+            "raw_value": 0.56,
+            "display_value": "Karnataka (0.56)",
+            "shap_value": 3.35,
+            "direction": "increases_risk",
+            "reason": "Karnataka historical rainfall variability raises risk by 3.4 pts."
+          },
+          {
+            "feature": "land_acres",
+            "label": "Cultivated Land Size (acres)",
+            "raw_value": 2.8,
+            "display_value": "2.8 acres",
+            "shap_value": 0.55,
+            "direction": "increases_risk",
+            "reason": "Cultivated area of 2.8 acres raises operational risk by 0.6 pts."
+          },
+          {
+            "feature": "crop_volatility_index",
+            "label": "Crop Revenue Volatility",
+            "raw_value": 0.42,
+            "display_value": "Pulses (0.42)",
+            "shap_value": 0.28,
+            "direction": "increases_risk",
+            "reason": "Pulses price/yield volatility raises risk by 0.3 pts."
+          },
+          {
+            "feature": "loan_amount_lakhs",
+            "label": "Requested Loan Amount (\u20b9 Lakhs)",
+            "raw_value": 0.95,
+            "display_value": "\u20b90.95L",
+            "shap_value": -0.22,
+            "direction": "reduces_risk",
+            "reason": "Requested principal of \u20b90.95L lowers risk by 0.2 pts."
+          }
+        ],
+        "summary_points": [
+          "Repayment history score of 655 raises risk by 11.8 pts.",
+          "Rainfed irrigation profile raises rainfall exposure risk by 10.9 pts.",
+          "Existing debt equals 24% of annual income, which lowers risk by 8.1 pts.",
+          "Requested loan is 0.50x annual farm income, which lowers risk by 6.7 pts."
+        ],
+        "top_risk_factors": [
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 655.0,
+            "display_value": "655 / 900",
+            "shap_value": 11.82,
+            "direction": "increases_risk",
+            "reason": "Repayment history score of 655 raises risk by 11.8 pts."
+          },
+          {
+            "feature": "irrigation_risk_code",
+            "label": "Irrigation Dependency",
+            "raw_value": 3.0,
+            "display_value": "Rainfed",
+            "shap_value": 10.86,
+            "direction": "increases_risk",
+            "reason": "Rainfed irrigation profile raises rainfall exposure risk by 10.9 pts."
+          },
+          {
+            "feature": "annual_income_lakhs",
+            "label": "Annual Farm Income (\u20b9 Lakhs)",
+            "raw_value": 1.9,
+            "display_value": "\u20b91.90L",
+            "shap_value": 4.71,
+            "direction": "increases_risk",
+            "reason": "Annual farm income of \u20b91.90L raises repayment risk by 4.7 pts."
+          }
+        ],
+        "top_protective_factors": [
+          {
+            "feature": "debt_to_income_ratio",
+            "label": "Existing Debt-to-Income Ratio",
+            "raw_value": 0.237,
+            "display_value": "24%",
+            "shap_value": -8.12,
+            "direction": "reduces_risk",
+            "reason": "Existing debt equals 24% of annual income, which lowers risk by 8.1 pts."
+          },
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 0.5,
+            "display_value": "0.50x",
+            "shap_value": -6.68,
+            "direction": "reduces_risk",
+            "reason": "Requested loan is 0.50x annual farm income, which lowers risk by 6.7 pts."
+          },
+          {
+            "feature": "existing_debt_lakhs",
+            "label": "Existing Debt (\u20b9 Lakhs)",
+            "raw_value": 0.45,
+            "display_value": "\u20b90.45L",
+            "shap_value": -3.45,
+            "direction": "reduces_risk",
+            "reason": "Outstanding prior debt of \u20b90.45L lowers risk by 3.4 pts."
+          }
+        ]
+      },
+      "policy": null,
+      "repayments": [],
+      "bank_reviews": []
+    },
+    {
+      "id": 4,
+      "loan_code": "LN-2026-104",
+      "farmer_id": 3,
+      "crop_type": "Wheat",
+      "region": "Punjab",
+      "season": "Kharif 2026",
+      "land_acres": 10.5,
+      "annual_income": 760000.0,
+      "existing_debt": 40000.0,
+      "irrigation_type": "Drip / Sprinkler",
+      "repayment_score": 805,
+      "loan_amount": 180000.0,
+      "disbursed_amount": 180000.0,
+      "outstanding_balance": 0.0,
+      "status": "Closed",
+      "decision_reason": "Low risk borrower with irrigated acreage and strong cash flow.",
+      "decided_by": "bank@agritrust.demo",
+      "insured": true,
+      "wants_insurance": true,
+      "coverage_plan": "standard",
+      "risk_score": 3.3,
+      "risk_tier": "Low",
+      "needs_bank_review": false,
+      "review_status": "Resolved",
+      "review_note": "",
+      "created_at": "2026-11-28T06:58:20.771870+00:00",
+      "updated_at": "2026-11-30T06:58:20.771870+00:00",
+      "farmer_name": "Gurpreet Singh",
+      "farmer_email": "gurpreet@agritrust.demo",
+      "farmer_phone": "+91 98140 55210",
+      "xai": {
+        "risk_score": 3.3,
+        "risk_probability": 0.033,
+        "risk_tier": "Low",
+        "base_risk_score": 49.9,
+        "recommendation": "Strong repayment capacity. Suitable for standard approval.",
+        "model_type": "RandomForestClassifier (Scikit-learn)",
+        "xai_engine": "SHAP TreeExplainer",
+        "contributions": [
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 805.0,
+            "display_value": "805 / 900",
+            "shap_value": -13.09,
+            "direction": "reduces_risk",
+            "reason": "Repayment history score of 805 lowers risk by 13.1 pts."
+          },
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 0.237,
+            "display_value": "0.24x",
+            "shap_value": -7.5,
+            "direction": "reduces_risk",
+            "reason": "Requested loan is 0.24x annual farm income, which lowers risk by 7.5 pts."
+          },
+          {
+            "feature": "irrigation_risk_code",
+            "label": "Irrigation Dependency",
+            "raw_value": 0.0,
+            "display_value": "Drip / Sprinkler",
+            "shap_value": -7.27,
+            "direction": "reduces_risk",
+            "reason": "Drip / Sprinkler irrigation profile lowers rainfall exposure risk by 7.3 pts."
+          },
+          {
+            "feature": "debt_to_income_ratio",
+            "label": "Existing Debt-to-Income Ratio",
+            "raw_value": 0.053,
+            "display_value": "5%",
+            "shap_value": -6.18,
+            "direction": "reduces_risk",
+            "reason": "Existing debt equals 5% of annual income, which lowers risk by 6.2 pts."
+          },
+          {
+            "feature": "annual_income_lakhs",
+            "label": "Annual Farm Income (\u20b9 Lakhs)",
+            "raw_value": 7.6,
+            "display_value": "\u20b97.60L",
+            "shap_value": -3.41,
+            "direction": "reduces_risk",
+            "reason": "Annual farm income of \u20b97.60L lowers repayment risk by 3.4 pts."
+          },
+          {
+            "feature": "land_acres",
+            "label": "Cultivated Land Size (acres)",
+            "raw_value": 10.5,
+            "display_value": "10.5 acres",
+            "shap_value": -3.17,
+            "direction": "reduces_risk",
+            "reason": "Cultivated area of 10.5 acres lowers operational risk by 3.2 pts."
+          },
+          {
+            "feature": "region_rainfall_risk",
+            "label": "Regional Rainfall Volatility",
+            "raw_value": 0.22,
+            "display_value": "Punjab (0.22)",
+            "shap_value": -2.76,
+            "direction": "reduces_risk",
+            "reason": "Punjab historical rainfall variability lowers risk by 2.8 pts."
+          },
+          {
+            "feature": "loan_amount_lakhs",
+            "label": "Requested Loan Amount (\u20b9 Lakhs)",
+            "raw_value": 1.8,
+            "display_value": "\u20b91.80L",
+            "shap_value": -1.23,
+            "direction": "reduces_risk",
+            "reason": "Requested principal of \u20b91.80L lowers risk by 1.2 pts."
+          },
+          {
+            "feature": "crop_volatility_index",
+            "label": "Crop Revenue Volatility",
+            "raw_value": 0.18,
+            "display_value": "Wheat (0.18)",
+            "shap_value": -1.09,
+            "direction": "reduces_risk",
+            "reason": "Wheat price/yield volatility lowers risk by 1.1 pts."
+          },
+          {
+            "feature": "existing_debt_lakhs",
+            "label": "Existing Debt (\u20b9 Lakhs)",
+            "raw_value": 0.4,
+            "display_value": "\u20b90.40L",
+            "shap_value": -0.92,
+            "direction": "reduces_risk",
+            "reason": "Outstanding prior debt of \u20b90.40L lowers risk by 0.9 pts."
+          }
+        ],
+        "summary_points": [
+          "Repayment history score of 805 lowers risk by 13.1 pts.",
+          "Requested loan is 0.24x annual farm income, which lowers risk by 7.5 pts.",
+          "Drip / Sprinkler irrigation profile lowers rainfall exposure risk by 7.3 pts.",
+          "Existing debt equals 5% of annual income, which lowers risk by 6.2 pts."
+        ],
+        "top_risk_factors": [],
+        "top_protective_factors": [
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 805.0,
+            "display_value": "805 / 900",
+            "shap_value": -13.09,
+            "direction": "reduces_risk",
+            "reason": "Repayment history score of 805 lowers risk by 13.1 pts."
+          },
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 0.237,
+            "display_value": "0.24x",
+            "shap_value": -7.5,
+            "direction": "reduces_risk",
+            "reason": "Requested loan is 0.24x annual farm income, which lowers risk by 7.5 pts."
+          },
+          {
+            "feature": "irrigation_risk_code",
+            "label": "Irrigation Dependency",
+            "raw_value": 0.0,
+            "display_value": "Drip / Sprinkler",
+            "shap_value": -7.27,
+            "direction": "reduces_risk",
+            "reason": "Drip / Sprinkler irrigation profile lowers rainfall exposure risk by 7.3 pts."
+          }
+        ]
+      },
+      "policy": {
+        "id": 3,
+        "policy_code": "POL-104",
+        "loan_code": "LN-2026-104",
+        "farmer_id": 3,
+        "plan_name": "Standard Drought Shield (60%)",
+        "region": "Punjab",
+        "season": "Kharif 2026",
+        "coverage_amount": 108000.0,
+        "premium_amount": 5760.0,
+        "rainfall_threshold_mm": 380.0,
+        "conditions_text": "Triggers if verified seasonal rainfall drops below 100% of the regional drought threshold. One payout per policy/season. Paid directly to reduce loan balance.",
+        "active": true,
+        "payout_executed": false,
+        "payout_amount": 0.0,
+        "observed_rainfall_mm": null,
+        "eligibility_status": "Awaiting Verification",
+        "eligibility_reason": "",
+        "verified_at": null,
+        "created_at": "2026-11-29T06:58:20.771870+00:00"
+      },
+      "repayments": [
+        {
+          "id": 2,
+          "loan_code": "LN-2026-104",
+          "amount": 180000.0,
+          "source": "Farmer Repayment",
+          "balance_before": 180000.0,
+          "balance_after": 0.0,
+          "note": "Harvest installment via AgriTrust portal",
+          "tx_hash": "0x9affb16c132eb2f6ad9df7ef365ed97fdaae55d60a1eb869392649f6d4256193",
+          "created_at": "2026-12-24T06:58:20.771870+00:00"
+        }
+      ],
+      "bank_reviews": []
+    },
+    {
+      "id": 3,
+      "loan_code": "LN-2026-103",
+      "farmer_id": 2,
+      "crop_type": "Groundnut",
+      "region": "Andhra Pradesh",
+      "season": "Kharif 2026",
+      "land_acres": 3.0,
+      "annual_income": 210000.0,
+      "existing_debt": 95000.0,
+      "irrigation_type": "Rainfed",
+      "repayment_score": 612,
+      "loan_amount": 140000.0,
+      "disbursed_amount": 0.0,
+      "outstanding_balance": 0.0,
+      "status": "Pending",
+      "decision_reason": "",
+      "decided_by": "",
+      "insured": false,
+      "wants_insurance": true,
+      "coverage_plan": "comprehensive",
+      "risk_score": 71.4,
+      "risk_tier": "High",
+      "needs_bank_review": false,
+      "review_status": "None",
+      "review_note": "",
+      "created_at": "2026-12-23T06:58:20.771870+00:00",
+      "updated_at": "2026-12-24T06:58:20.771870+00:00",
+      "farmer_name": "Ananya Reddy",
+      "farmer_email": "ananya@agritrust.demo",
+      "farmer_phone": "+91 98490 33182",
+      "xai": {
+        "risk_score": 71.4,
+        "risk_probability": 0.7144,
+        "risk_tier": "High",
+        "base_risk_score": 49.9,
+        "recommendation": "Elevated default probability. Bank officer review, collateral, or insurance advised.",
+        "model_type": "RandomForestClassifier (Scikit-learn)",
+        "xai_engine": "SHAP TreeExplainer",
+        "contributions": [
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 612.0,
+            "display_value": "612 / 900",
+            "shap_value": 13.11,
+            "direction": "increases_risk",
+            "reason": "Repayment history score of 612 raises risk by 13.1 pts."
+          },
+          {
+            "feature": "irrigation_risk_code",
+            "label": "Irrigation Dependency",
+            "raw_value": 3.0,
+            "display_value": "Rainfed",
+            "shap_value": 11.61,
+            "direction": "increases_risk",
+            "reason": "Rainfed irrigation profile raises rainfall exposure risk by 11.6 pts."
+          },
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 0.667,
+            "display_value": "0.67x",
+            "shap_value": -6.42,
+            "direction": "reduces_risk",
+            "reason": "Requested loan is 0.67x annual farm income, which lowers risk by 6.4 pts."
+          },
+          {
+            "feature": "annual_income_lakhs",
+            "label": "Annual Farm Income (\u20b9 Lakhs)",
+            "raw_value": 2.1,
+            "display_value": "\u20b92.10L",
+            "shap_value": 4.35,
+            "direction": "increases_risk",
+            "reason": "Annual farm income of \u20b92.10L raises repayment risk by 4.4 pts."
+          },
+          {
+            "feature": "existing_debt_lakhs",
+            "label": "Existing Debt (\u20b9 Lakhs)",
+            "raw_value": 0.95,
+            "display_value": "\u20b90.95L",
+            "shap_value": -1.61,
+            "direction": "reduces_risk",
+            "reason": "Outstanding prior debt of \u20b90.95L lowers risk by 1.6 pts."
+          },
+          {
+            "feature": "region_rainfall_risk",
+            "label": "Regional Rainfall Volatility",
+            "raw_value": 0.48,
+            "display_value": "Andhra Pradesh (0.48)",
+            "shap_value": -1.46,
+            "direction": "reduces_risk",
+            "reason": "Andhra Pradesh historical rainfall variability lowers risk by 1.5 pts."
+          },
+          {
+            "feature": "debt_to_income_ratio",
+            "label": "Existing Debt-to-Income Ratio",
+            "raw_value": 0.452,
+            "display_value": "45%",
+            "shap_value": 1.08,
+            "direction": "increases_risk",
+            "reason": "Existing debt equals 45% of annual income, which raises risk by 1.1 pts."
+          },
+          {
+            "feature": "land_acres",
+            "label": "Cultivated Land Size (acres)",
+            "raw_value": 3.0,
+            "display_value": "3.0 acres",
+            "shap_value": 0.9,
+            "direction": "increases_risk",
+            "reason": "Cultivated area of 3.0 acres raises operational risk by 0.9 pts."
+          },
+          {
+            "feature": "loan_amount_lakhs",
+            "label": "Requested Loan Amount (\u20b9 Lakhs)",
+            "raw_value": 1.4,
+            "display_value": "\u20b91.40L",
+            "shap_value": -0.45,
+            "direction": "reduces_risk",
+            "reason": "Requested principal of \u20b91.40L lowers risk by 0.4 pts."
+          },
+          {
+            "feature": "crop_volatility_index",
+            "label": "Crop Revenue Volatility",
+            "raw_value": 0.48,
+            "display_value": "Groundnut (0.48)",
+            "shap_value": 0.39,
+            "direction": "increases_risk",
+            "reason": "Groundnut price/yield volatility raises risk by 0.4 pts."
+          }
+        ],
+        "summary_points": [
+          "Repayment history score of 612 raises risk by 13.1 pts.",
+          "Rainfed irrigation profile raises rainfall exposure risk by 11.6 pts.",
+          "Requested loan is 0.67x annual farm income, which lowers risk by 6.4 pts.",
+          "Annual farm income of \u20b92.10L raises repayment risk by 4.4 pts."
+        ],
+        "top_risk_factors": [
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 612.0,
+            "display_value": "612 / 900",
+            "shap_value": 13.11,
+            "direction": "increases_risk",
+            "reason": "Repayment history score of 612 raises risk by 13.1 pts."
+          },
+          {
+            "feature": "irrigation_risk_code",
+            "label": "Irrigation Dependency",
+            "raw_value": 3.0,
+            "display_value": "Rainfed",
+            "shap_value": 11.61,
+            "direction": "increases_risk",
+            "reason": "Rainfed irrigation profile raises rainfall exposure risk by 11.6 pts."
+          },
+          {
+            "feature": "annual_income_lakhs",
+            "label": "Annual Farm Income (\u20b9 Lakhs)",
+            "raw_value": 2.1,
+            "display_value": "\u20b92.10L",
+            "shap_value": 4.35,
+            "direction": "increases_risk",
+            "reason": "Annual farm income of \u20b92.10L raises repayment risk by 4.4 pts."
+          }
+        ],
+        "top_protective_factors": [
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 0.667,
+            "display_value": "0.67x",
+            "shap_value": -6.42,
+            "direction": "reduces_risk",
+            "reason": "Requested loan is 0.67x annual farm income, which lowers risk by 6.4 pts."
+          },
+          {
+            "feature": "existing_debt_lakhs",
+            "label": "Existing Debt (\u20b9 Lakhs)",
+            "raw_value": 0.95,
+            "display_value": "\u20b90.95L",
+            "shap_value": -1.61,
+            "direction": "reduces_risk",
+            "reason": "Outstanding prior debt of \u20b90.95L lowers risk by 1.6 pts."
+          },
+          {
+            "feature": "region_rainfall_risk",
+            "label": "Regional Rainfall Volatility",
+            "raw_value": 0.48,
+            "display_value": "Andhra Pradesh (0.48)",
+            "shap_value": -1.46,
+            "direction": "reduces_risk",
+            "reason": "Andhra Pradesh historical rainfall variability lowers risk by 1.5 pts."
+          }
+        ]
+      },
+      "policy": null,
+      "repayments": [],
+      "bank_reviews": []
+    },
+    {
+      "id": 2,
+      "loan_code": "LN-2026-102",
+      "farmer_id": 1,
+      "crop_type": "Rice",
+      "region": "Karnataka",
+      "season": "Kharif 2026",
+      "land_acres": 5.5,
+      "annual_income": 420000.0,
+      "existing_debt": 50000.0,
+      "irrigation_type": "Canal",
+      "repayment_score": 735,
+      "loan_amount": 120000.0,
+      "disbursed_amount": 120000.0,
+      "outstanding_balance": 120000.0,
+      "status": "Approved",
+      "decision_reason": "Low-medium risk profile with canal irrigation and strong repayment history.",
+      "decided_by": "bank@agritrust.demo",
+      "insured": true,
+      "wants_insurance": true,
+      "coverage_plan": "comprehensive",
+      "risk_score": 6.5,
+      "risk_tier": "Low",
+      "needs_bank_review": false,
+      "review_status": "None",
+      "review_note": "",
+      "created_at": "2026-12-10T06:58:20.771870+00:00",
+      "updated_at": "2026-12-12T06:58:20.771870+00:00",
+      "farmer_name": "Ravi Deshmukh",
+      "farmer_email": "farmer@agritrust.demo",
+      "farmer_phone": "+91 98230 11204",
+      "xai": {
+        "risk_score": 6.5,
+        "risk_probability": 0.0652,
+        "risk_tier": "Low",
+        "base_risk_score": 49.9,
+        "recommendation": "Strong repayment capacity. Suitable for standard approval.",
+        "model_type": "RandomForestClassifier (Scikit-learn)",
+        "xai_engine": "SHAP TreeExplainer",
+        "contributions": [
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 735.0,
+            "display_value": "735 / 900",
+            "shap_value": -12.73,
+            "direction": "reduces_risk",
+            "reason": "Repayment history score of 735 lowers risk by 12.7 pts."
+          },
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 0.286,
+            "display_value": "0.29x",
+            "shap_value": -10.04,
+            "direction": "reduces_risk",
+            "reason": "Requested loan is 0.29x annual farm income, which lowers risk by 10.0 pts."
+          },
+          {
+            "feature": "irrigation_risk_code",
+            "label": "Irrigation Dependency",
+            "raw_value": 1.0,
+            "display_value": "Canal",
+            "shap_value": -8.39,
+            "direction": "reduces_risk",
+            "reason": "Canal irrigation profile lowers rainfall exposure risk by 8.4 pts."
+          },
+          {
+            "feature": "debt_to_income_ratio",
+            "label": "Existing Debt-to-Income Ratio",
+            "raw_value": 0.119,
+            "display_value": "12%",
+            "shap_value": -6.98,
+            "direction": "reduces_risk",
+            "reason": "Existing debt equals 12% of annual income, which lowers risk by 7.0 pts."
+          },
+          {
+            "feature": "annual_income_lakhs",
+            "label": "Annual Farm Income (\u20b9 Lakhs)",
+            "raw_value": 4.2,
+            "display_value": "\u20b94.20L",
+            "shap_value": -1.7,
+            "direction": "reduces_risk",
+            "reason": "Annual farm income of \u20b94.20L lowers repayment risk by 1.7 pts."
+          },
+          {
+            "feature": "loan_amount_lakhs",
+            "label": "Requested Loan Amount (\u20b9 Lakhs)",
+            "raw_value": 1.2,
+            "display_value": "\u20b91.20L",
+            "shap_value": -1.5,
+            "direction": "reduces_risk",
+            "reason": "Requested principal of \u20b91.20L lowers risk by 1.5 pts."
+          },
+          {
+            "feature": "region_rainfall_risk",
+            "label": "Regional Rainfall Volatility",
+            "raw_value": 0.56,
+            "display_value": "Karnataka (0.56)",
+            "shap_value": 1.37,
+            "direction": "increases_risk",
+            "reason": "Karnataka historical rainfall variability raises risk by 1.4 pts."
+          },
+          {
+            "feature": "crop_volatility_index",
+            "label": "Crop Revenue Volatility",
+            "raw_value": 0.34,
+            "display_value": "Rice (0.34)",
+            "shap_value": -1.31,
+            "direction": "reduces_risk",
+            "reason": "Rice price/yield volatility lowers risk by 1.3 pts."
+          },
+          {
+            "feature": "land_acres",
+            "label": "Cultivated Land Size (acres)",
+            "raw_value": 5.5,
+            "display_value": "5.5 acres",
+            "shap_value": -1.12,
+            "direction": "reduces_risk",
+            "reason": "Cultivated area of 5.5 acres lowers operational risk by 1.1 pts."
+          },
+          {
+            "feature": "existing_debt_lakhs",
+            "label": "Existing Debt (\u20b9 Lakhs)",
+            "raw_value": 0.5,
+            "display_value": "\u20b90.50L",
+            "shap_value": -1.01,
+            "direction": "reduces_risk",
+            "reason": "Outstanding prior debt of \u20b90.50L lowers risk by 1.0 pts."
+          }
+        ],
+        "summary_points": [
+          "Repayment history score of 735 lowers risk by 12.7 pts.",
+          "Requested loan is 0.29x annual farm income, which lowers risk by 10.0 pts.",
+          "Canal irrigation profile lowers rainfall exposure risk by 8.4 pts.",
+          "Existing debt equals 12% of annual income, which lowers risk by 7.0 pts."
+        ],
+        "top_risk_factors": [
+          {
+            "feature": "region_rainfall_risk",
+            "label": "Regional Rainfall Volatility",
+            "raw_value": 0.56,
+            "display_value": "Karnataka (0.56)",
+            "shap_value": 1.37,
+            "direction": "increases_risk",
+            "reason": "Karnataka historical rainfall variability raises risk by 1.4 pts."
+          }
+        ],
+        "top_protective_factors": [
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 735.0,
+            "display_value": "735 / 900",
+            "shap_value": -12.73,
+            "direction": "reduces_risk",
+            "reason": "Repayment history score of 735 lowers risk by 12.7 pts."
+          },
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 0.286,
+            "display_value": "0.29x",
+            "shap_value": -10.04,
+            "direction": "reduces_risk",
+            "reason": "Requested loan is 0.29x annual farm income, which lowers risk by 10.0 pts."
+          },
+          {
+            "feature": "irrigation_risk_code",
+            "label": "Irrigation Dependency",
+            "raw_value": 1.0,
+            "display_value": "Canal",
+            "shap_value": -8.39,
+            "direction": "reduces_risk",
+            "reason": "Canal irrigation profile lowers rainfall exposure risk by 8.4 pts."
+          }
+        ]
+      },
+      "policy": {
+        "id": 2,
+        "policy_code": "POL-102",
+        "loan_code": "LN-2026-102",
+        "farmer_id": 1,
+        "plan_name": "Comprehensive Monsoon Guard (85%)",
+        "region": "Karnataka",
+        "season": "Kharif 2026",
+        "coverage_amount": 102000.0,
+        "premium_amount": 5760.0,
+        "rainfall_threshold_mm": 508.8,
+        "conditions_text": "Higher trigger sensitivity (106% of baseline threshold) and 85% coverage of loan principal. Tiered payout: 40% / 70% / 100% of insured sum. One payout per season.",
+        "active": true,
+        "payout_executed": false,
+        "payout_amount": 0.0,
+        "observed_rainfall_mm": null,
+        "eligibility_status": "Awaiting Verification",
+        "eligibility_reason": "",
+        "verified_at": null,
+        "created_at": "2026-12-11T06:58:20.771870+00:00"
+      },
+      "repayments": [],
+      "bank_reviews": []
+    },
+    {
+      "id": 1,
+      "loan_code": "LN-2026-101",
+      "farmer_id": 1,
+      "crop_type": "Cotton",
+      "region": "Maharashtra",
+      "season": "Kharif 2026",
+      "land_acres": 4.2,
+      "annual_income": 280000.0,
+      "existing_debt": 75000.0,
+      "irrigation_type": "Borewell",
+      "repayment_score": 690,
+      "loan_amount": 150000.0,
+      "disbursed_amount": 150000.0,
+      "outstanding_balance": 60000.0,
+      "status": "Approved",
+      "decision_reason": "Approved with Standard Drought Shield due to cotton rainfall sensitivity.",
+      "decided_by": "bank@agritrust.demo",
+      "insured": true,
+      "wants_insurance": true,
+      "coverage_plan": "standard",
+      "risk_score": 30.2,
+      "risk_tier": "Low",
+      "needs_bank_review": true,
+      "review_status": "Pending Review",
+      "review_note": "Insurance payout covered \u20b990,000; \u20b960,000 remaining eligible for bank restructuring review.",
+      "created_at": "2026-12-01T06:58:20.771870+00:00",
+      "updated_at": "2026-12-23T06:58:20.771870+00:00",
+      "farmer_name": "Ravi Deshmukh",
+      "farmer_email": "farmer@agritrust.demo",
+      "farmer_phone": "+91 98230 11204",
+      "xai": {
+        "risk_score": 30.2,
+        "risk_probability": 0.3024,
+        "risk_tier": "Low",
+        "base_risk_score": 49.9,
+        "recommendation": "Strong repayment capacity. Suitable for standard approval.",
+        "model_type": "RandomForestClassifier (Scikit-learn)",
+        "xai_engine": "SHAP TreeExplainer",
+        "contributions": [
+          {
+            "feature": "debt_to_income_ratio",
+            "label": "Existing Debt-to-Income Ratio",
+            "raw_value": 0.268,
+            "display_value": "27%",
+            "shap_value": -9.63,
+            "direction": "reduces_risk",
+            "reason": "Existing debt equals 27% of annual income, which lowers risk by 9.6 pts."
+          },
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 690.0,
+            "display_value": "690 / 900",
+            "shap_value": -9.21,
+            "direction": "reduces_risk",
+            "reason": "Repayment history score of 690 lowers risk by 9.2 pts."
+          },
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 0.536,
+            "display_value": "0.54x",
+            "shap_value": -8.5,
+            "direction": "reduces_risk",
+            "reason": "Requested loan is 0.54x annual farm income, which lowers risk by 8.5 pts."
+          },
+          {
+            "feature": "region_rainfall_risk",
+            "label": "Regional Rainfall Volatility",
+            "raw_value": 0.68,
+            "display_value": "Maharashtra (0.68)",
+            "shap_value": 5.15,
+            "direction": "increases_risk",
+            "reason": "Maharashtra historical rainfall variability raises risk by 5.2 pts."
+          },
+          {
+            "feature": "irrigation_risk_code",
+            "label": "Irrigation Dependency",
+            "raw_value": 2.0,
+            "display_value": "Borewell",
+            "shap_value": 2.65,
+            "direction": "increases_risk",
+            "reason": "Borewell irrigation profile raises rainfall exposure risk by 2.6 pts."
+          },
+          {
+            "feature": "crop_volatility_index",
+            "label": "Crop Revenue Volatility",
+            "raw_value": 0.62,
+            "display_value": "Cotton (0.62)",
+            "shap_value": 2.16,
+            "direction": "increases_risk",
+            "reason": "Cotton price/yield volatility raises risk by 2.2 pts."
+          },
+          {
+            "feature": "existing_debt_lakhs",
+            "label": "Existing Debt (\u20b9 Lakhs)",
+            "raw_value": 0.75,
+            "display_value": "\u20b90.75L",
+            "shap_value": -1.53,
+            "direction": "reduces_risk",
+            "reason": "Outstanding prior debt of \u20b90.75L lowers risk by 1.5 pts."
+          },
+          {
+            "feature": "land_acres",
+            "label": "Cultivated Land Size (acres)",
+            "raw_value": 4.2,
+            "display_value": "4.2 acres",
+            "shap_value": -0.67,
+            "direction": "reduces_risk",
+            "reason": "Cultivated area of 4.2 acres lowers operational risk by 0.7 pts."
+          },
+          {
+            "feature": "loan_amount_lakhs",
+            "label": "Requested Loan Amount (\u20b9 Lakhs)",
+            "raw_value": 1.5,
+            "display_value": "\u20b91.50L",
+            "shap_value": -0.51,
+            "direction": "reduces_risk",
+            "reason": "Requested principal of \u20b91.50L lowers risk by 0.5 pts."
+          },
+          {
+            "feature": "annual_income_lakhs",
+            "label": "Annual Farm Income (\u20b9 Lakhs)",
+            "raw_value": 2.8,
+            "display_value": "\u20b92.80L",
+            "shap_value": 0.4,
+            "direction": "increases_risk",
+            "reason": "Annual farm income of \u20b92.80L raises repayment risk by 0.4 pts."
+          }
+        ],
+        "summary_points": [
+          "Existing debt equals 27% of annual income, which lowers risk by 9.6 pts.",
+          "Repayment history score of 690 lowers risk by 9.2 pts.",
+          "Requested loan is 0.54x annual farm income, which lowers risk by 8.5 pts.",
+          "Maharashtra historical rainfall variability raises risk by 5.2 pts."
+        ],
+        "top_risk_factors": [
+          {
+            "feature": "region_rainfall_risk",
+            "label": "Regional Rainfall Volatility",
+            "raw_value": 0.68,
+            "display_value": "Maharashtra (0.68)",
+            "shap_value": 5.15,
+            "direction": "increases_risk",
+            "reason": "Maharashtra historical rainfall variability raises risk by 5.2 pts."
+          },
+          {
+            "feature": "irrigation_risk_code",
+            "label": "Irrigation Dependency",
+            "raw_value": 2.0,
+            "display_value": "Borewell",
+            "shap_value": 2.65,
+            "direction": "increases_risk",
+            "reason": "Borewell irrigation profile raises rainfall exposure risk by 2.6 pts."
+          },
+          {
+            "feature": "crop_volatility_index",
+            "label": "Crop Revenue Volatility",
+            "raw_value": 0.62,
+            "display_value": "Cotton (0.62)",
+            "shap_value": 2.16,
+            "direction": "increases_risk",
+            "reason": "Cotton price/yield volatility raises risk by 2.2 pts."
+          }
+        ],
+        "top_protective_factors": [
+          {
+            "feature": "debt_to_income_ratio",
+            "label": "Existing Debt-to-Income Ratio",
+            "raw_value": 0.268,
+            "display_value": "27%",
+            "shap_value": -9.63,
+            "direction": "reduces_risk",
+            "reason": "Existing debt equals 27% of annual income, which lowers risk by 9.6 pts."
+          },
+          {
+            "feature": "historical_repayment_score",
+            "label": "Credit / Repayment Score",
+            "raw_value": 690.0,
+            "display_value": "690 / 900",
+            "shap_value": -9.21,
+            "direction": "reduces_risk",
+            "reason": "Repayment history score of 690 lowers risk by 9.2 pts."
+          },
+          {
+            "feature": "loan_to_income_ratio",
+            "label": "Loan-to-Income Ratio",
+            "raw_value": 0.536,
+            "display_value": "0.54x",
+            "shap_value": -8.5,
+            "direction": "reduces_risk",
+            "reason": "Requested loan is 0.54x annual farm income, which lowers risk by 8.5 pts."
+          }
+        ]
+      },
+      "policy": {
+        "id": 1,
+        "policy_code": "POL-101",
+        "loan_code": "LN-2026-101",
+        "farmer_id": 1,
+        "plan_name": "Standard Drought Shield (60%)",
+        "region": "Maharashtra",
+        "season": "Kharif 2026",
+        "coverage_amount": 90000.0,
+        "premium_amount": 4800.0,
+        "rainfall_threshold_mm": 520.0,
+        "conditions_text": "Triggers if verified seasonal rainfall drops below 100% of the regional drought threshold. One payout per policy/season. Paid directly to reduce loan balance.",
+        "active": true,
+        "payout_executed": true,
+        "payout_amount": 90000.0,
+        "observed_rainfall_mm": 312.0,
+        "eligibility_status": "Paid Out",
+        "eligibility_reason": "Observed rainfall (312.0 mm) is 208.0 mm (40.0%) below policy threshold (520.0 mm). Severe Trigger (100% of insured cover).",
+        "verified_at": "2026-12-23T06:58:20.771870+00:00",
+        "created_at": "2026-12-02T06:58:20.771870+00:00"
+      },
+      "repayments": [
+        {
+          "id": 1,
+          "loan_code": "LN-2026-101",
+          "amount": 90000.0,
+          "source": "Insurance Payout",
+          "balance_before": 150000.0,
+          "balance_after": 60000.0,
+          "note": "Automated weather payout (POL-101)",
+          "tx_hash": "0xadf370daf6d9016c634da5ff205f3ee3d61a311d269e3e65c5ecee2376033f84",
+          "created_at": "2026-12-23T06:58:20.771870+00:00"
+        }
+      ],
+      "bank_reviews": []
+    }
+  ],
+  "insurance_fund": {
+    "id": 1,
+    "initial_corpus": 5000000.0,
+    "current_balance": 4910000.0,
+    "total_paid_out": 90000.0,
+    "total_premiums_collected": 16320.0,
+    "updated_at": "2026-11-29T06:58:20.771870+00:00"
+  },
+  "weather_readings": [
+    {
+      "id": 4,
+      "region": "Andhra Pradesh",
+      "season": "Kharif 2026",
+      "station_id": "IMD-AP-43181",
+      "historical_avg_mm": 690.0,
+      "threshold_mm": 460.0,
+      "actual_mm": 640.0,
+      "deficit_pct": 7.2,
+      "severity": "Normal",
+      "scenario": "normal",
+      "source": "Simulated IMD-Style Weather Oracle",
+      "recorded_by": "insurance@agritrust.demo",
+      "recorded_at": "2026-12-20T06:58:20.771870+00:00"
+    },
+    {
+      "id": 3,
+      "region": "Karnataka",
+      "season": "Kharif 2026",
+      "station_id": "IMD-KA-43295",
+      "historical_avg_mm": 720.0,
+      "threshold_mm": 480.0,
+      "actual_mm": 442.0,
+      "deficit_pct": 38.6,
+      "severity": "Moderate Deficit",
+      "scenario": "moderate_drought",
+      "source": "Simulated IMD-Style Weather Oracle",
+      "recorded_by": "insurance@agritrust.demo",
+      "recorded_at": "2026-12-22T06:58:20.771870+00:00"
+    },
+    {
+      "id": 2,
+      "region": "Punjab",
+      "season": "Kharif 2026",
+      "station_id": "IMD-PB-42097",
+      "historical_avg_mm": 540.0,
+      "threshold_mm": 380.0,
+      "actual_mm": 518.0,
+      "deficit_pct": 4.1,
+      "severity": "Normal",
+      "scenario": "normal",
+      "source": "Simulated IMD-Style Weather Oracle",
+      "recorded_by": "insurance@agritrust.demo",
+      "recorded_at": "2026-12-19T06:58:20.771870+00:00"
+    },
+    {
+      "id": 1,
+      "region": "Maharashtra",
+      "season": "Kharif 2026",
+      "station_id": "IMD-MH-43063",
+      "historical_avg_mm": 780.0,
+      "threshold_mm": 520.0,
+      "actual_mm": 312.0,
+      "deficit_pct": 60.0,
+      "severity": "Severe Deficit",
+      "scenario": "severe_drought",
+      "source": "Simulated IMD-Style Weather Oracle",
+      "recorded_by": "insurance@agritrust.demo",
+      "recorded_at": "2026-12-21T06:58:20.771870+00:00"
+    }
+  ],
+  "payouts": [
+    {
+      "id": 1,
+      "policy_code": "POL-101",
+      "loan_code": "LN-2026-101",
+      "observed_rainfall_mm": 312.0,
+      "threshold_mm": 520.0,
+      "shortfall_pct": 40.0,
+      "amount": 90000.0,
+      "balance_before": 150000.0,
+      "balance_after": 60000.0,
+      "tx_hash": "0xadf370daf6d9016c634da5ff205f3ee3d61a311d269e3e65c5ecee2376033f84",
+      "executed_by": "insurance@agritrust.demo",
+      "executed_at": "2026-12-23T06:58:20.771870+00:00",
+      "region": "Maharashtra",
+      "season": "Kharif 2026",
+      "farmer_name": "Ravi Deshmukh"
+    }
+  ],
+  "ledger_events": [
+    {
+      "id": 18,
+      "entity_code": "LN-2026-107",
+      "event_type": "LOAN_SUBMITTED",
+      "amount": 210000.0,
+      "note": "Risk: Low (5.2%)",
+      "actor": "gurpreet@agritrust.demo",
+      "tx_hash": "0xbbb2eb5b285e1310cc87ed6118aefca52d3464ddeabb623302a5b52c7591d4e1",
+      "block_number": 18,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:21.203131+00:00"
+    },
+    {
+      "id": 17,
+      "entity_code": "LN-2026-106",
+      "event_type": "LOAN_REJECTED",
+      "amount": 220000.0,
+      "note": "Existing debt exceeds 110% of annual income and requested loan is 1.69x income on rainfed land.",
+      "actor": "bank@agritrust.demo",
+      "tx_hash": "0xac0f9e14d0c83319402cd8fa463a5dc50153bf799296b80ae047c1862736d4c5",
+      "block_number": 17,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:21.173805+00:00"
+    },
+    {
+      "id": 16,
+      "entity_code": "LN-2026-106",
+      "event_type": "LOAN_SUBMITTED",
+      "amount": 220000.0,
+      "note": "Risk: High (94.1%)",
+      "actor": "ananya@agritrust.demo",
+      "tx_hash": "0x7520df1aa1b27856b629818ffc4f53d284bfad7b33b0c3af46b48a9f1b1ef56a",
+      "block_number": 16,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:21.173787+00:00"
+    },
+    {
+      "id": 15,
+      "entity_code": "LN-2026-105",
+      "event_type": "LOAN_APPROVED_DISBURSED",
+      "amount": 95000.0,
+      "note": "Approved uninsured on farmer opt-out; flagged for seasonal monitoring.",
+      "actor": "bank@agritrust.demo",
+      "tx_hash": "0xc5a78d2a63a33461dea4ade08ca21bb5b83b46edd673cf717ecd56917823d96b",
+      "block_number": 15,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:21.126630+00:00"
+    },
+    {
+      "id": 14,
+      "entity_code": "LN-2026-105",
+      "event_type": "LOAN_SUBMITTED",
+      "amount": 95000.0,
+      "note": "Risk: Medium (63.0%)",
+      "actor": "lakshmi@agritrust.demo",
+      "tx_hash": "0x369d28e90c7e9355e038a20fb75385329bc7ebdd3fb5a19a385806e53c142bc8",
+      "block_number": 14,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:21.126611+00:00"
+    },
+    {
+      "id": 13,
+      "entity_code": "LN-2026-104",
+      "event_type": "LOAN_CLOSED",
+      "amount": 180000.0,
+      "note": "Borrower seasonal harvest repayment",
+      "actor": "gurpreet@agritrust.demo",
+      "tx_hash": "0x9affb16c132eb2f6ad9df7ef365ed97fdaae55d60a1eb869392649f6d4256193",
+      "block_number": 13,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:21.088109+00:00"
+    },
+    {
+      "id": 12,
+      "entity_code": "POL-104",
+      "event_type": "POLICY_REGISTERED",
+      "amount": 108000.0,
+      "note": "Linked to LN-2026-104 | Punjab, Kharif 2026 | Trigger < 380 mm",
+      "actor": "insurance@agritrust.demo",
+      "tx_hash": "0x9ebb3f36d65e265e70d4b519d64e432397c8bd94adb14bab751e1ba4bddc5380",
+      "block_number": 12,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:21.088022+00:00"
+    },
+    {
+      "id": 11,
+      "entity_code": "LN-2026-104",
+      "event_type": "LOAN_APPROVED_DISBURSED",
+      "amount": 180000.0,
+      "note": "Low risk borrower with irrigated acreage and strong cash flow.",
+      "actor": "bank@agritrust.demo",
+      "tx_hash": "0x5a0888f5ebeae0849cb6fb9ea306dd9d195907163cfd96696649e0fbd5d5c897",
+      "block_number": 11,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:21.087923+00:00"
+    },
+    {
+      "id": 10,
+      "entity_code": "LN-2026-104",
+      "event_type": "LOAN_SUBMITTED",
+      "amount": 180000.0,
+      "note": "Risk: Low (3.3%)",
+      "actor": "gurpreet@agritrust.demo",
+      "tx_hash": "0xdc2774f08f9044a224234fd64fde6c12018a3a8bf684070b2a169be9f13d30b9",
+      "block_number": 10,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:21.087855+00:00"
+    },
+    {
+      "id": 9,
+      "entity_code": "LN-2026-103",
+      "event_type": "LOAN_SUBMITTED",
+      "amount": 140000.0,
+      "note": "Risk: High (71.4%)",
+      "actor": "ananya@agritrust.demo",
+      "tx_hash": "0x216715630b301e051effe090ba20485147a528eaf7636618035fd7c191ae7144",
+      "block_number": 9,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:21.046707+00:00"
+    },
+    {
+      "id": 8,
+      "entity_code": "POL-102",
+      "event_type": "POLICY_REGISTERED",
+      "amount": 102000.0,
+      "note": "Linked to LN-2026-102 | Karnataka, Kharif 2026 | Trigger < 509 mm",
+      "actor": "insurance@agritrust.demo",
+      "tx_hash": "0xce27435de5ad024876735e8fe9b1d5d36ba7923cbf4faeb3f3a1bda6b7132741",
+      "block_number": 8,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:20.994907+00:00"
+    },
+    {
+      "id": 7,
+      "entity_code": "LN-2026-102",
+      "event_type": "LOAN_APPROVED_DISBURSED",
+      "amount": 120000.0,
+      "note": "Low-medium risk profile with canal irrigation and strong repayment history.",
+      "actor": "bank@agritrust.demo",
+      "tx_hash": "0xc05dbe6a38d02a1e68e8f74933fdc495fde55e135fb94bf53a8a94feb97a0c1b",
+      "block_number": 7,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:20.994609+00:00"
+    },
+    {
+      "id": 6,
+      "entity_code": "LN-2026-102",
+      "event_type": "LOAN_SUBMITTED",
+      "amount": 120000.0,
+      "note": "Risk: Low (6.5%)",
+      "actor": "farmer@agritrust.demo",
+      "tx_hash": "0xafdfd5603efacae08a9ad489774d2f48fbf915572d27c4a04375db6a1bd9fb18",
+      "block_number": 6,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:20.994568+00:00"
+    },
+    {
+      "id": 5,
+      "entity_code": "POL-101",
+      "event_type": "WEATHER_PAYOUT_EXECUTED",
+      "amount": 90000.0,
+      "note": "Observed rainfall (312.0 mm) is 208.0 mm (40.0%) below policy threshold (520.0 mm). Severe Trigger (100% of insured cover).",
+      "actor": "insurance@agritrust.demo",
+      "tx_hash": "0xadf370daf6d9016c634da5ff205f3ee3d61a311d269e3e65c5ecee2376033f84",
+      "block_number": 5,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:20.955247+00:00"
+    },
+    {
+      "id": 4,
+      "entity_code": "POL-101",
+      "event_type": "POLICY_REGISTERED",
+      "amount": 90000.0,
+      "note": "Linked to LN-2026-101 | Maharashtra, Kharif 2026 | Trigger < 520 mm",
+      "actor": "insurance@agritrust.demo",
+      "tx_hash": "0xcfb24267cf325edd76ee45bbbbf7990a72dc384e29b3c0999199f909ce6f29fa",
+      "block_number": 4,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:20.955222+00:00"
+    },
+    {
+      "id": 3,
+      "entity_code": "LN-2026-101",
+      "event_type": "LOAN_APPROVED_DISBURSED",
+      "amount": 150000.0,
+      "note": "Approved with Standard Drought Shield due to cotton rainfall sensitivity.",
+      "actor": "bank@agritrust.demo",
+      "tx_hash": "0x0c506d6a5cad32ad3285c37f536ce2170cc7174c0285be650c67387a143e33e9",
+      "block_number": 3,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:20.954887+00:00"
+    },
+    {
+      "id": 2,
+      "entity_code": "LN-2026-101",
+      "event_type": "LOAN_SUBMITTED",
+      "amount": 150000.0,
+      "note": "Risk: Low (30.2%)",
+      "actor": "farmer@agritrust.demo",
+      "tx_hash": "0xc737aa89373c07b725863cd1b665da4d16a16f663d3f16610f39063c3cfad103",
+      "block_number": 2,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:20.954819+00:00"
+    },
+    {
+      "id": 1,
+      "entity_code": "FUND",
+      "event_type": "POOL_INITIALIZED",
+      "amount": 5000000.0,
+      "note": "Demo AgriTrust Insurance Fund corpus",
+      "actor": "system",
+      "tx_hash": "0xa8d16fff2d5cd7e048eb16f8040a9d05c7c9c87e841240ffe2df5cb422f6ce7d",
+      "block_number": 1,
+      "chain_mode": "local_hash_chain",
+      "created_at": "2026-12-25T06:58:20.772105+00:00"
+    }
+  ],
+  "meta": {
+    "crops": [
+      "Wheat",
+      "Rice",
+      "Pulses",
+      "Maize",
+      "Groundnut",
+      "Cotton",
+      "Sugarcane"
+    ],
+    "regions": [
+      "Andhra Pradesh",
+      "Gujarat",
+      "Karnataka",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Punjab",
+      "Tamil Nadu",
+      "Uttar Pradesh"
+    ],
+    "seasons": [
+      "Kharif 2026",
+      "Rabi 2026"
+    ],
+    "irrigation_types": [
+      "Drip / Sprinkler",
+      "Canal",
+      "Borewell",
+      "Rainfed"
+    ],
+    "crop_risk_map": {
+      "Wheat": 0.18,
+      "Rice": 0.34,
+      "Pulses": 0.42,
+      "Maize": 0.45,
+      "Groundnut": 0.48,
+      "Cotton": 0.62,
+      "Sugarcane": 0.5
+    },
+    "irrigation_map": {
+      "Drip / Sprinkler": 0,
+      "Canal": 1,
+      "Borewell": 2,
+      "Rainfed": 3
+    },
+    "region_volatility_map": {
+      "Punjab": 0.22,
+      "Uttar Pradesh": 0.34,
+      "Tamil Nadu": 0.46,
+      "Andhra Pradesh": 0.48,
+      "Madhya Pradesh": 0.52,
+      "Karnataka": 0.56,
+      "Gujarat": 0.6,
+      "Maharashtra": 0.68
+    },
+    "insurance_plans": {
+      "standard": {
+        "name": "Standard Drought Shield (60%)",
+        "coverage_ratio": 0.6,
+        "premium_rate": 0.032,
+        "threshold_factor": 1.0,
+        "conditions": "Triggers if verified seasonal rainfall drops below 100% of the regional drought threshold. One payout per policy/season. Paid directly to reduce loan balance."
+      },
+      "comprehensive": {
+        "name": "Comprehensive Monsoon Guard (85%)",
+        "coverage_ratio": 0.85,
+        "premium_rate": 0.048,
+        "threshold_factor": 1.06,
+        "conditions": "Higher trigger sensitivity (106% of baseline threshold) and 85% coverage of loan principal. Tiered payout: 40% / 70% / 100% of insured sum. One payout per season."
+      }
+    },
+    "region_baselines": [
+      {
+        "region": "Maharashtra",
+        "season": "Kharif 2026",
+        "historical_avg_mm": 780.0,
+        "default_threshold_mm": 520.0,
+        "drought_warning_mm": 620.0,
+        "station_id": "IMD-MH-43063"
+      },
+      {
+        "region": "Punjab",
+        "season": "Kharif 2026",
+        "historical_avg_mm": 540.0,
+        "default_threshold_mm": 380.0,
+        "drought_warning_mm": 440.0,
+        "station_id": "IMD-PB-42097"
+      },
+      {
+        "region": "Karnataka",
+        "season": "Kharif 2026",
+        "historical_avg_mm": 720.0,
+        "default_threshold_mm": 480.0,
+        "drought_warning_mm": 570.0,
+        "station_id": "IMD-KA-43295"
+      },
+      {
+        "region": "Tamil Nadu",
+        "season": "Rabi 2026",
+        "historical_avg_mm": 460.0,
+        "default_threshold_mm": 310.0,
+        "drought_warning_mm": 370.0,
+        "station_id": "IMD-TN-43279"
+      },
+      {
+        "region": "Madhya Pradesh",
+        "season": "Kharif 2026",
+        "historical_avg_mm": 810.0,
+        "default_threshold_mm": 540.0,
+        "drought_warning_mm": 640.0,
+        "station_id": "IMD-MP-42667"
+      },
+      {
+        "region": "Andhra Pradesh",
+        "season": "Kharif 2026",
+        "historical_avg_mm": 690.0,
+        "default_threshold_mm": 460.0,
+        "drought_warning_mm": 540.0,
+        "station_id": "IMD-AP-43181"
+      },
+      {
+        "region": "Gujarat",
+        "season": "Kharif 2026",
+        "historical_avg_mm": 650.0,
+        "default_threshold_mm": 430.0,
+        "drought_warning_mm": 510.0,
+        "station_id": "IMD-GJ-42647"
+      },
+      {
+        "region": "Uttar Pradesh",
+        "season": "Rabi 2026",
+        "historical_avg_mm": 390.0,
+        "default_threshold_mm": 260.0,
+        "drought_warning_mm": 315.0,
+        "station_id": "IMD-UP-42369"
+      }
+    ],
+    "model_metrics": {
+      "model_type": "RandomForestClassifier (Scikit-learn)",
+      "xai_engine": "SHAP TreeExplainer",
+      "training_rows": 2400,
+      "test_rows": 528,
+      "accuracy": 0.714,
+      "roc_auc": 0.7623,
+      "default_rate": 0.255,
+      "base_probability": 0.2548,
+      "feature_columns": [
+        "loan_to_income_ratio",
+        "debt_to_income_ratio",
+        "land_acres",
+        "annual_income_lakhs",
+        "existing_debt_lakhs",
+        "loan_amount_lakhs",
+        "irrigation_risk_code",
+        "crop_volatility_index",
+        "region_rainfall_risk",
+        "historical_repayment_score"
+      ],
+      "feature_labels": {
+        "loan_to_income_ratio": "Loan-to-Income Ratio",
+        "debt_to_income_ratio": "Existing Debt-to-Income Ratio",
+        "land_acres": "Cultivated Land Size (acres)",
+        "annual_income_lakhs": "Annual Farm Income (\u20b9 Lakhs)",
+        "existing_debt_lakhs": "Existing Debt (\u20b9 Lakhs)",
+        "loan_amount_lakhs": "Requested Loan Amount (\u20b9 Lakhs)",
+        "irrigation_risk_code": "Irrigation Dependency",
+        "crop_volatility_index": "Crop Revenue Volatility",
+        "region_rainfall_risk": "Regional Rainfall Volatility",
+        "historical_repayment_score": "Credit / Repayment Score"
+      },
+      "feature_importances": {
+        "historical_repayment_score": 0.3004,
+        "loan_to_income_ratio": 0.1248,
+        "debt_to_income_ratio": 0.1211,
+        "irrigation_risk_code": 0.1088,
+        "land_acres": 0.0728,
+        "annual_income_lakhs": 0.0726,
+        "loan_amount_lakhs": 0.0642,
+        "existing_debt_lakhs": 0.0622,
+        "region_rainfall_risk": 0.0477,
+        "crop_volatility_index": 0.0253
+      }
+    }
+  }
+}

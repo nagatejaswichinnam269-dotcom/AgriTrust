@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+frontend/dist/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local databases & env
+backend/agritrust.db
+.env
+.env.local
+
+# Hardhat build outputs
+blockchain/artifacts/
+blockchain/cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+*.db
+
+*.bak
